@@ -1,0 +1,1 @@
+Welcome to the Gajigo wiki! This is where we document the Architecture of our microservices.
